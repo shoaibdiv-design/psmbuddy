@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Map pin with a shop roof: a BA at a store -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,24c-11.6,0 -21,9.4 -21,21c0,15.8 21,39 21,39s21,-23.2 21,-39C75,33.4 65.6,24 54,24z"/>
+    <path android:fillColor="#1F3A5F"
+        android:pathData="M42,40h24l-3,-7h-18z M44,41h20v12h-20z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M51,45h6v8h-6z"/>
+</vector>
